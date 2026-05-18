@@ -72,7 +72,8 @@ Al estar compilado en un **único archivo independiente**, ponerlo en marcha es 
 
 	1. Clonar el repositorio: git clone https://github.com/gen973/maileval.git
 
-	2. cd maileval	
+	2. cd maileval
+	
 	3. Ejecutar el archivo .py.
 
 Al tratarse de una aplicación web, navega a http://localhost:7531 para acceder.
