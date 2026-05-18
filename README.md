@@ -42,7 +42,7 @@
 
 - **Servidor API Web Embebido**: Incluye su propio microservidor HTTP para que puedas consumirlo de forma local o integrarlo en arquitecturas de microservicios con facilidad.
 
-*Tecnologías y Dependencias*
+**Tecnologías y Dependencias**
 
 El script automatiza y gestiona la instalación autónoma de dependencias si faltan en el sistema operativo host. Las principales librerías que utiliza son:
 
