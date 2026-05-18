@@ -1,4 +1,4 @@
-**Mail Eval** es un motor todo-en-uno desarrollado en Python y empaquetado en un único fichero, diseñado para el análisis forense de e-mails en lso formatos `.eml` y `.msg`.
+**Mail Eval** es un motor todo-en-uno desarrollado en Python y empaquetado en un único fichero, diseñado para el análisis forense de e-mails en los formatos `.eml` y `.msg`.
 
 **Características Principales**
 
